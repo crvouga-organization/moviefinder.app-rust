@@ -1,0 +1,25 @@
+{
+  "$schema": "https://raw.githubusercontent.com/crvouga-organization/personal/main/packages/infra/app/hosting.schema.json",
+  "services": {
+    "moviefinder-app-rust": {
+      "build": {
+        "dockerfile": "./Dockerfile",
+        "context": "."
+      },
+      "hostname": "moviefinder-app-rust.chrisvouga.dev",
+      "port": 3000,
+      "env": {
+        "PORT": "3000"
+      },
+      "secrets": [
+        "TMDB_API_READ_ACCESS_TOKEN",
+        "TWILIO_ACCOUNT_SID",
+        "TWILIO_AUTH_TOKEN",
+        "TWILIO_SERVICE_SID"
+      ],
+      "platform": [
+        "DATABASE_URL"
+      ]
+    }
+  }
+}
