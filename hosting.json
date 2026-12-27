@@ -1,5 +1,5 @@
 {
-  "$schema": "https://raw.githubusercontent.com/crvouga-organization/personal/main/packages/infra/app/hosting.schema.json",
+  "$schema": "https://raw.githubusercontent.com/crvouga-organization/app-starter/main/hosting.schema.json",
   "services": {
     "moviefinder-app-rust": {
       "build": {
@@ -16,9 +16,6 @@
         "TWILIO_ACCOUNT_SID",
         "TWILIO_AUTH_TOKEN",
         "TWILIO_SERVICE_SID"
-      ],
-      "platform": [
-        "DATABASE_URL"
       ]
     }
   }
